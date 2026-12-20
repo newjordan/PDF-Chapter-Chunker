@@ -210,7 +210,7 @@ Edit the `toc_patterns` list in the `PDFChunker` class to support new formats.
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MITNC-1.0 License (MIT + NO CLAUDE) - see the [LICENSE](LICENSE) file for details.
 
 ## 🙏 Acknowledgments
 
